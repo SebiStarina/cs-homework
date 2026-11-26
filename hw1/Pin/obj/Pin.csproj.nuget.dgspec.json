@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/kanna/Проекты/cs-homework/secret/secret.csproj": {}
+    "/home/kanna/Проекты/cs-homework/hw1/Pin/Pin.csproj": {}
   },
   "projects": {
-    "/home/kanna/Проекты/cs-homework/secret/secret.csproj": {
+    "/home/kanna/Проекты/cs-homework/hw1/Pin/Pin.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/kanna/Проекты/cs-homework/secret/secret.csproj",
-        "projectName": "secret",
-        "projectPath": "/home/kanna/Проекты/cs-homework/secret/secret.csproj",
+        "projectUniqueName": "/home/kanna/Проекты/cs-homework/hw1/Pin/Pin.csproj",
+        "projectName": "Pin",
+        "projectPath": "/home/kanna/Проекты/cs-homework/hw1/Pin/Pin.csproj",
         "packagesPath": "/home/kanna/.nuget/packages/",
-        "outputPath": "/home/kanna/Проекты/cs-homework/secret/obj/",
+        "outputPath": "/home/kanna/Проекты/cs-homework/hw1/Pin/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/kanna/.nuget/NuGet/NuGet.Config"
@@ -24,6 +24,7 @@
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -38,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "imports": [
             "net461",
@@ -54,18 +56,12 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[10.0.14, 10.0.14]"
-            }
-          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.114/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/kanna/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
